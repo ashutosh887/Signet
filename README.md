@@ -12,9 +12,8 @@ cryptography. It gives every agent a verifiable identity, signs every action
 into a tamper-evident envelope, scores behavioural drift with a quantum-kernel
 anomaly detector, and propagates revocation across the fleet in under a second.
 
-This README is the canonical source of truth for what's built. The pitch deck
-lives at [`docs/DECK.md`](docs/DECK.md); the system diagram at
-[`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
+This README is the canonical source of truth for what's built. The system
+diagram is at [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
 ---
 
@@ -300,13 +299,10 @@ signet/
 │
 ├── docs/
 │   ├── ARCHITECTURE.md         System diagram + data flow
-│   ├── DECK.md                 Pitch deck (Phase 1 PPT, bullets-only)
-│   ├── QA.md                   Twelve rehearsed judging questions
 │   ├── RFC-DRAFT.md            IETF PQUIP Internet-Draft outline
 │   └── benchmark/              Reproducible quantum vs RBF AUC benchmark
 │
 ├── .github/workflows/ci.yml    Build liboqs, install, SDK smoke + round-trip
-├── CLAUDE.md                   Codebase guide for AI assistants
 └── README.md                   This file
 ```
 
@@ -952,14 +948,11 @@ TypeScript SDK tests run separately: `cd sdk-ts && pnpm test`.
 ## Documentation
 
 - [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — system diagram and data flow
-- [`docs/DECK.md`](docs/DECK.md) — pitch deck (Phase 1 PPT, bullets-only)
-- [`docs/QA.md`](docs/QA.md) — twelve rehearsed judging questions
 - [`docs/RFC-DRAFT.md`](docs/RFC-DRAFT.md) — IETF PQUIP Internet-Draft outline
 - [`docs/benchmark/`](docs/benchmark/) — reproducible quantum vs RBF benchmark
 - [`firmware-arduino/README.md`](firmware-arduino/README.md) — ESP32-S3 PlatformIO firmware (boot button)
 - [`firmware/README.md`](firmware/README.md) — ESP32-C3 ESP-IDF firmware (Plan B, voice trigger)
 - [`sdk-ts/README.md`](sdk-ts/README.md) — TypeScript SDK usage
-- [`CLAUDE.md`](CLAUDE.md) — codebase guide for AI assistants
 
 ---
 
